@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Return To India — Watch Episodes</title>
+<meta name="description" content="🇺🇸 → 🇮🇳 Moving back to India. Real costs, tax traps & decisions — with numbers. New Telugu + Hindi episode daily.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f3ede2;color:#2b2118;padding:28px 16px 40px}
+  .wrap{max-width:520px;margin:0 auto}
+  .head{text-align:center;margin-bottom:22px}
+  .head img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #7a1f2b}
+  h1{font-size:26px;margin:14px 0 6px;color:#7a1f2b}
+  .bio{font-size:15px;line-height:1.5;color:#5a4a3a}
+  .top{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 8px}
+  a.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:16px;padding:15px 12px;border-radius:14px}
+  .yt{background:#7a1f2b;color:#fff}
+  .ig{background:#fff;color:#7a1f2b;border:2px solid #7a1f2b}
+  .filters{display:flex;gap:8px;justify-content:center;margin:16px 0 18px}
+  .filters button{font:inherit;font-weight:600;font-size:14px;padding:8px 18px;border-radius:999px;border:2px solid #7a1f2b;background:transparent;color:#7a1f2b;cursor:pointer}
+  .filters button.on{background:#7a1f2b;color:#fff}
+  .card{background:#fffdf8;border:1px solid #e3d5c0;border-radius:16px;padding:16px;margin-bottom:14px}
+  .card h2{font-size:18px;color:#7a1f2b;margin-bottom:2px}
+  .card p{font-size:14px;color:#5a4a3a;margin-bottom:12px;line-height:1.45}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .row a{font-size:15px;padding:13px 8px}
+  .foot{text-align:center;font-size:13px;color:#8a7663;line-height:1.6;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <img src="dp.png" alt="The Return To India">
+    <h1>The Return To India</h1>
+    <p class="bio">🇺🇸 → 🇮🇳 Moving back to India<br>Real costs, tax traps &amp; decisions — with numbers<br>New Telugu + Hindi episode daily</p>
+    <div class="top">
+      <a class="btn yt" href="https://www.youtube.com/@TheReturnToIndia">▶️ Subscribe on YouTube</a>
+      <a class="btn ig" href="https://www.instagram.com/thereturntoindia">📸 Follow on Instagram</a>
+    </div>
+  </div>
+
+  <div class="filters">
+    <button class="on" data-f="all">All</button>
+    <button data-f="telugu">Telugu</button>
+    <button data-f="hindi">Hindi</button>
+  </div>
+
+  <div id="eps"></div>
+
+  <p class="foot">🎬 New episode daily — carousel 9 PM EST, video 7 AM EST<br>AI-generated characters. General information only, not tax/financial advice.</p>
+</div>
+<script>
+const EPISODES = [
+  {n:4, lang:"telugu", title:"RNOR ante enti?", desc:"April 2027 = 365 days, RNOR 2 years. October 2027 = 182 days, RNOR 3 years. 6 months late = 1 year extra.", yt:"https://youtube.com/shorts/okWDVzCRzi0", ig:"https://www.instagram.com/reel/Dhc1QkFODe9/"},
+  {n:4, lang:"hindi", title:"RNOR kya hai?", desc:"April 2027 = 365 days, RNOR 2 years. October 2027 = 182 days, RNOR 3 years. 6 months late = 1 year extra.", yt:"https://youtube.com/shorts/Ho52KoWtvbE", ig:"https://www.instagram.com/reel/Dhb01OLM8kd/"},
+  {n:3, lang:"telugu", title:"Return month tappu ayithe lakhs tax?!", desc:"Flight date kanna return date important. RNOR planning miss ayithe lakhs tax padachu.", yt:"https://youtube.com/shorts/AmPOrKyigRs", ig:"https://www.instagram.com/reel/Dhau_yXOP3R/"},
+  {n:3, lang:"hindi", title:"Return month galat toh lakhs tax?!", desc:"Flight date se zyada return date important. RNOR planning miss hua toh lakhs tax pad sakta hai.", yt:"https://youtube.com/shorts/GqwOqFkq_Ac", ig:"https://www.instagram.com/reel/DhZdp1nvmod/"},
+  {n:2, lang:"telugu", title:"Amma ki cheppesindi!", desc:"Wife told her mother they are returning. Husband still unsure — tax, school, job check cheyyali.", yt:"https://youtube.com/shorts/H1ovpsUtlII", ig:"https://www.instagram.com/reel/DhWo9-bMdN5/"},
+  {n:2, lang:"hindi", title:"Mummy ko bol diya!", desc:"Wife ne mummy ko bol diya ki return kar rahe hain. Husband abhi unsure — tax, school, job check karna hai.", yt:"https://youtube.com/shorts/4ZTyA1xziEo", ig:"https://www.instagram.com/reel/DhYDYgspr0n/"},
+  {n:1, lang:"telugu", title:"India ki return veldhama?", desc:"The first question every NRI family asks — USA vadili India ki vellala?", yt:"https://youtube.com/shorts/HZ9NkqZbBdw", ig:"https://www.instagram.com/reel/DhULl_DvtUg/"},
+  {n:1, lang:"hindi", title:"India return chalein?", desc:"Har NRI family ka pehla sawaal — USA chhodkar India wapas jaayein?", yt:"https://youtube.com/shorts/dit6PMG_Veo", ig:"https://www.instagram.com/reel/DhVb3kgOyUM/"}
+];
+const box = document.getElementById('eps');
+function render(f){
+  box.innerHTML = EPISODES.filter(e => f==='all' || e.lang===f).map(e => `
+    <div class="card">
+      <h2>Episode ${e.n} · ${e.lang==='telugu'?'Telugu':'Hindi'}</h2>
+      <p><strong>${e.title}</strong><br>${e.desc}</p>
+      <div class="row">
+        <a class="btn yt" href="${e.yt}">▶️ YouTube</a>
+        <a class="btn ig" href="${e.ig}">📸 Instagram Reel</a>
+      </div>
+    </div>`).join('');
+}
+document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.filters button').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); render(b.dataset.f);
+});
+render('all');
+</script>
+</body>
+</html>
