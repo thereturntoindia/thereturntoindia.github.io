@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Return To India — Watch Episodes</title>
-<meta name="description" content="🇺🇸 → 🇮🇳 Moving back to India. Real costs, tax traps & decisions — with numbers. New Telugu + Hindi episode daily.">
+<meta name="description" content="🇺🇸 → 🇮🇳 Moving back to India. Real costs, tax traps & decisions — with numbers. New Telugu + English episode daily.">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f3ede2;color:#2b2118;padding:28px 16px 40px}
@@ -33,7 +33,7 @@
   <div class="head">
     <img src="dp.png" alt="The Return To India">
     <h1>The Return To India</h1>
-    <p class="bio">🇺🇸 → 🇮🇳 Moving back to India<br>Real costs, tax traps &amp; decisions — with numbers<br>New Telugu + Hindi episode daily</p>
+    <p class="bio">🇺🇸 → 🇮🇳 Moving back to India<br>Real costs, tax traps &amp; decisions — with numbers<br>New Telugu + English episode daily</p>
     <div class="top">
       <a class="btn yt" href="https://www.youtube.com/@TheReturnToIndia">▶️ Subscribe on YouTube</a>
       <a class="btn ig" href="https://www.instagram.com/thereturntoindia">📸 Follow on Instagram</a>
@@ -43,25 +43,23 @@
   <div class="filters">
     <button class="on" data-f="all">All</button>
     <button data-f="telugu">Telugu</button>
-    <button data-f="english">English</button>    <button data-f="hindi">Hindi</button>
+    <button data-f="english">English</button>
+    <button data-f="hindi">Hindi</button>
   </div>
 
   <div id="eps"></div>
 
-  <p class="foot">🎬 New episode daily — carousel 9 PM EST, video 7 AM EST<br>AI-generated characters. General information only, not tax/financial advice.</p>
+  <p class="foot">🎬 New episode daily — carousel 7 PM EST, video 7:30 AM EST<br>AI-generated characters. General information only, not tax/financial advice.</p>
 </div>
 <script>
-const EPISODES = [   {n:6, lang:"english", title:"$50,000 = $30,000?", desc:"$100k in 401(k) • $50k withdrawal plan • $50k left in 401(k). All at once, withholding + penalty can take $20,000. All at once or periodically?", yt:"https://youtube.com/shorts/0MSWm6pX6nw", ig:"https://www.instagram.com/reel/DhkryVpO1yB/"},
+const EPISODES = [
+  {n:6, lang:"english", title:"$1,000 a month = $45,000?", desc:"$100k in 401(k) • $50k withdrawal plan • $50k left in 401(k). Monthly periodic withdrawal RNOR + ROR: about $45,000 vs $30,000 all at once. Monthly or all at once?", yt:"https://youtube.com/shorts/hwbDlPR-eeM", ig:"https://www.instagram.com/reel/DhlA417vfqB/", carousel:"https://www.instagram.com/p/Dhk_6BfvaK0/"},
   {n:5, lang:"hindi", title:"$100,000 SAFE HAI?", desc:"401(k), IRA US mein hi reh sakta hai. Bank, brokerage kuch band ho sakte hain — plan bina touch nahi karna chahiye!", yt:"https://youtube.com/shorts/lyU_SWTotxQ", ig:"https://www.instagram.com/reel/DhiG4X2pbs4/"},
- {n:5, lang:"telugu", title:"$100,000 SAFE AA?", desc:"", yt:"https://youtube.com/shorts/G9no7Xuay2E", ig:"https://www.instagram.com/reel/Dhfjg4iug5L/"},
+  {n:5, lang:"telugu", title:"$100,000 SAFE AA?", desc:"401(k), IRA US lone undochu. Bank, brokerage konni close cheyyachu — plan lekunda touch cheyyakudadhu!", yt:"https://youtube.com/shorts/G9no7Xuay2E", ig:"https://www.instagram.com/reel/Dhfjg4iug5L/"},
   {n:4, lang:"telugu", title:"RNOR ante enti?", desc:"April 2027 = 365 days, RNOR 2 years. October 2027 = 182 days, RNOR 3 years. 6 months late = 1 year extra.", yt:"https://youtube.com/shorts/okWDVzCRzi0", ig:"https://www.instagram.com/reel/Dhc1QkFODe9/"},
-  {n:4, lang:"hindi", title:"RNOR kya hai?", desc:"April 2027 = 365 days, RNOR 2 years. October 2027 = 182 days, RNOR 3 years. 6 months late = 1 year extra.", yt:"https://youtube.com/shorts/Ho52KoWtvbE", ig:"https://www.instagram.com/reel/Dhb01OLM8kd/"},
   {n:3, lang:"telugu", title:"Return month tappu ayithe lakhs tax?!", desc:"Flight date kanna return date important. RNOR planning miss ayithe lakhs tax padachu.", yt:"https://youtube.com/shorts/AmPOrKyigRs", ig:"https://www.instagram.com/reel/Dhau_yXOP3R/"},
-  {n:3, lang:"hindi", title:"Return month galat toh lakhs tax?!", desc:"Flight date se zyada return date important. RNOR planning miss hua toh lakhs tax pad sakta hai.", yt:"https://youtube.com/shorts/GqwOqFkq_Ac", ig:"https://www.instagram.com/reel/DhZdp1nvmod/"},
   {n:2, lang:"telugu", title:"Amma ki cheppesindi!", desc:"Wife told her mother they are returning. Husband still unsure — tax, school, job check cheyyali.", yt:"https://youtube.com/shorts/H1ovpsUtlII", ig:"https://www.instagram.com/reel/DhWo9-bMdN5/"},
-  {n:2, lang:"hindi", title:"Mummy ko bol diya!", desc:"Wife ne mummy ko bol diya ki return kar rahe hain. Husband abhi unsure — tax, school, job check karna hai.", yt:"https://youtube.com/shorts/4ZTyA1xziEo", ig:"https://www.instagram.com/reel/DhYDYgspr0n/"},
   {n:1, lang:"telugu", title:"India ki return veldhama?", desc:"The first question every NRI family asks — USA vadili India ki vellala?", yt:"https://youtube.com/shorts/HZ9NkqZbBdw", ig:"https://www.instagram.com/reel/DhULl_DvtUg/"},
-  {n:1, lang:"hindi", title:"India return chalein?", desc:"Har NRI family ka pehla sawaal — USA chhodkar India wapas jaayein?", yt:"https://youtube.com/shorts/dit6PMG_Veo", ig:"https://www.instagram.com/reel/DhVb3kgOyUM/"}
 ];
 const box = document.getElementById('eps');
 function render(f){
@@ -73,6 +71,7 @@ function render(f){
         <a class="btn yt" href="${e.yt}">▶️ YouTube</a>
         <a class="btn ig" href="${e.ig}">📸 Instagram Reel</a>
       </div>
+      ${e.carousel ? `<div class="row" style="margin-top:10px"><a class="btn ig" href="${e.carousel}">🖼️ Instagram Carousel</a></div>` : ''}
     </div>`).join('');
 }
 document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
